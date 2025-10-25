@@ -8,7 +8,7 @@ public class HelloController {
 
 	@GetMapping("/hello")
 	public String index() {
-		return "Hola Mundo!";
+		return "Hello World!";
 	}
 
 }
